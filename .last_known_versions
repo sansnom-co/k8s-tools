@@ -1,4 +1,4 @@
-kubectl=v1.37.3
+kubectl=v1.37.4
 helm=v4.3.3
 jq=jq-1.8.2
 skopeo=v1.25.2
